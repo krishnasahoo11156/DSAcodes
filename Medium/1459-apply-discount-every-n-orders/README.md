@@ -2,7 +2,7 @@
 
 **Difficulty:** Medium  
 **Language:** Java  
-**Runtime:** 123 ms  
+**Runtime:** 121 ms  
 **Memory:** 85.4 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/apply-discount-every-n-orders/)
 

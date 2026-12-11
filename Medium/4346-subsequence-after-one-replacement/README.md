@@ -2,8 +2,8 @@
 
 **Difficulty:** Medium  
 **Language:** Java  
-**Runtime:** 15 ms  
-**Memory:** 47.7 MB  
+**Runtime:** 18 ms  
+**Memory:** 47 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/subsequence-after-one-replacement/)
 
 ## Problem Description

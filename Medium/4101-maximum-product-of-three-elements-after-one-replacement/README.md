@@ -2,8 +2,8 @@
 
 **Difficulty:** Medium  
 **Language:** Java  
-**Runtime:** 43 ms  
-**Memory:** 96.8 MB  
+**Runtime:** 42 ms  
+**Memory:** 96.5 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/)
 
 ## Problem Description

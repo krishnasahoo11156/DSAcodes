@@ -3,7 +3,7 @@
 **Difficulty:** Easy  
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 43.1 MB  
+**Memory:** 42.3 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/length-of-last-word/)
 
 ## Problem Description

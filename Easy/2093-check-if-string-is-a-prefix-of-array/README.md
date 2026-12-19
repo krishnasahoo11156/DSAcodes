@@ -3,7 +3,7 @@
 **Difficulty:** Easy  
 **Language:** Java  
 **Runtime:** 1 ms  
-**Memory:** 43 MB  
+**Memory:** 42.5 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
 
 ## Problem Description

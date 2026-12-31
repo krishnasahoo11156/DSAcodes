@@ -2,8 +2,8 @@
 
 **Difficulty:** Medium  
 **Language:** Java  
-**Runtime:** 9 ms  
-**Memory:** 193.4 MB  
+**Runtime:** 10 ms  
+**Memory:** 193.8 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/)
 
 ## Problem Description

@@ -3,7 +3,7 @@
 **Difficulty:** Easy  
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 110.4 MB  
+**Memory:** 110.5 MB  
 **Link:** [Problem Link](https://leetcode.com/problems/find-center-of-star-graph/)
 
 ## Problem Description
